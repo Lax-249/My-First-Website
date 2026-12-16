@@ -1,0 +1,25 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Details</title>
+</head>
+<body>
+
+    <h1>Welcome to My Webpage</h1>
+
+    <h2>Student Details</h2>
+
+    <p>Name: Lakshita</p>
+    <p>Course: BSc Computer Science</p>
+    <p>College: Sir Syed Institute</p>
+
+    <h3>My Hobbies</h3>
+    <ul>
+        <li>Reading</li>
+        <li>Listening to Music</li>
+        <li>Learning Coding</li>
+    </ul>
+
+</body>
+</html>
